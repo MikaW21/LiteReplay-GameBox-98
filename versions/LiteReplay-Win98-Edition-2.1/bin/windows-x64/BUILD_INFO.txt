@@ -1,0 +1,10 @@
+LiteReplay Win98 Edition 2.1 — 2026-12-02
+Software by Yuzi_Lj
+Windows x64 Release: WinLibs MinGW-w64 GCC 16.2.0 (POSIX/UCRT).
+Derived from LiteReplay Retro Edition 1.0. The Windows build embeds the GitHub avatar and the shared Explorer, window, and tray icon.
+Game activity, media classification, status notifications, and disk space accounting.
+1.7 adds a cached CRT desktop, a cassette wallpaper, multi-resolution CDE icons, an Explorer-style game browser toolbar, and distinct event sounds.
+1.8 adds continuous screen recording, editing during capture, automatic instant replay for registered games, and three-second save notifications.
+1.9 adds recording shortcuts, timestamped markers, and interrupted recording recovery.
+2.0 adds a desktop Feature Overview for nine recording, screenshot and management actions.
+2.1 adds a separate retro media player and 360p, 480p and 540p presets.
