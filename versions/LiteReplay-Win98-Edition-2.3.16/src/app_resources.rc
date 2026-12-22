@@ -1,0 +1,32 @@
+#include <windows.h>
+#include <commctrl.h>
+#include "app_resources.h"
+
+IDI_LITEREPLAY ICON "../bin/windows-x64/assets/0.ico"
+IDB_GITHUB_AVATAR BITMAP "../bin/windows-x64/assets/github-avatar.bmp"
+
+#include "games.rc"
+
+1 VERSIONINFO
+FILEVERSION 2,3,16,0
+PRODUCTVERSION 2,3,16,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040904b0"
+  BEGIN
+   VALUE "FileDescription", "LiteReplay Win98 Edition"
+   VALUE "FileVersion", "2.3.16"
+   VALUE "ProductName", "LiteReplay GameBox 98"
+   VALUE "ProductVersion", "2.3.16"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0409, 1200
+ END
+END
