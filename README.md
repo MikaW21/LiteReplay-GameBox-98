@@ -2,7 +2,7 @@
 
 LiteReplay GameBox 98（Win98 Edition）是 Yuzi_Lj 制作的 Windows x64 游戏回放工具。按快捷键保存刚才的游戏画面，在素材库中找到录像，直接选取片段并剪辑导出。可以使用紧凑播放器，也可以切换到带开始菜单和任务栏的复古桌面。
 
-**[下载 2.3.25 完整 ZIP](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/download/v2.3.25/LiteReplay-Win98-Edition-2.3.25.zip)** · [更新说明和校验值](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/tag/v2.3.25) · [使用说明](versions/LiteReplay-Win98-Edition-2.3.25/README.md) · [全部版本](https://github.com/MikaW21/LiteReplay-GameBox-98/releases)
+**[下载 2.3.26 完整 ZIP](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/download/v2.3.26/LiteReplay-Win98-Edition-2.3.26.zip)** · [更新说明和校验值](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/tag/v2.3.26) · [使用说明](versions/LiteReplay-Win98-Edition-2.3.26/README.md) · [全部版本](https://github.com/MikaW21/LiteReplay-GameBox-98/releases)
 
 ## 开始使用
 
@@ -12,7 +12,11 @@ LiteReplay GameBox 98（Win98 Edition）是 Yuzi_Lj 制作的 Windows x64 游戏
 
 Win98 指界面风格，程序面向现代 64 位 Windows。Win98 Edition 从 LiteReplay Retro Edition 派生，在本仓库独立维护。部分版本的「关于」窗口会打开 LiteReplay 原版仓库，下载 Win98 版请使用本页的链接。
 
-**English** · Download and extract the [Windows x64 ZIP](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/download/v2.3.25/LiteReplay-Win98-Edition-2.3.25.zip). Exit any running copy from the system tray, then start `bin\windows-x64\LiteReplay-Win98.exe` inside the extracted folder.
+**English** · Download and extract the [Windows x64 ZIP](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/download/v2.3.26/LiteReplay-Win98-Edition-2.3.26.zip). Exit any running copy from the system tray, then start `bin\windows-x64\LiteReplay-Win98.exe` inside the extracted folder.
+
+## 2.3.26 更新
+
+主播放器、独立预览、素材库和剪辑页按视频时间戳同步音画。连续拖动进度条时以最后一次定位为准，暂停后恢复播放也会重新对齐。原始录像和导出方式保持不变。
 
 ## 在剪辑页选择素材
 
@@ -33,6 +37,7 @@ Win98 指界面风格，程序面向现代 64 位 Windows。Win98 Edition 从 Li
 
 | 下载范围 | 主要变化 | 对应目录 |
 | --- | --- | --- |
+| [2.3.26](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/tag/v2.3.26) | 修正预览音画同步、画面闪烁和连续拖动定位 | [2.3.26](versions/LiteReplay-Win98-Edition-2.3.26) |
 | [2.3.21 至 2.3.25](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/tag/v2.3.25) | 剪辑素材库、悬停预览、播放偏好 | [2.3.25](versions/LiteReplay-Win98-Edition-2.3.25) |
 | [2.3.16 至 2.3.20](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/tag/v2.3.20) | 快捷操作、原位剪辑、时间轴缩略图和音频峰值 | [2.3.20](versions/LiteReplay-Win98-Edition-2.3.20) |
 | [2.3.11 至 2.3.15](https://github.com/MikaW21/LiteReplay-GameBox-98/releases/tag/v2.3.15) | 可折叠的十段均衡器和播放控件 | [2.3.15](versions/LiteReplay-Win98-Edition-2.3.15) |
@@ -70,4 +75,4 @@ Win98 指界面风格，程序面向现代 64 位 Windows。Win98 Edition 从 Li
 
 ## 源码和许可
 
-[LiteReplay 许可证](LICENSE) · [第三方组件说明](versions/LiteReplay-Win98-Edition-2.3.25/THIRD_PARTY.md) · [FFmpeg、AMF 和 NV Codec Headers 源码归档](https://github.com/MikaW21/LiteReplay/tree/e7acdc6210d63f0ea6eaed0d67b297fc5cb0b7a9/third_party_sources) · [作者 Yuzi_Lj / MikaW21](https://github.com/MikaW21)
+[LiteReplay 许可证](LICENSE) · [第三方组件说明](versions/LiteReplay-Win98-Edition-2.3.26/THIRD_PARTY.md) · [FFmpeg、AMF 和 NV Codec Headers 源码归档](https://github.com/MikaW21/LiteReplay/tree/e7acdc6210d63f0ea6eaed0d67b297fc5cb0b7a9/third_party_sources) · [作者 Yuzi_Lj / MikaW21](https://github.com/MikaW21)
